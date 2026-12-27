@@ -1,0 +1,352 @@
+[
+  {
+    "text": "Kenapa satu kata bisa disebut kalam,",
+    "startMs": 0,
+    "endMs": 2200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "sedangkan tiga kata belum tentu?",
+    "startMs": 2200,
+    "endMs": 4600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Padahal sama-sama memiliki arti.",
+    "startMs": 4720,
+    "endMs": 6900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Yuk, kita belajar nahwu dari dasar!",
+    "startMs": 7000,
+    "endMs": 9900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Dalam kitab Al-Jurumiyah dijelaskan,",
+    "startMs": 10000,
+    "endMs": 13560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ",
+    "startMs": 13580,
+    "endMs": 18120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Kalam memiliki empat syarat.",
+    "startMs": 18120,
+    "endMs": 20030,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Lafaz, yaitu suara yang mengandung huruf hijaiyah.",
+    "startMs": 20030,
+    "endMs": 24140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Murakkab, yaitu tersusun dari dua kata atau lebih.",
+    "startMs": 24140,
+    "endMs": 28000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mufid, yaitu maknanya sempurna.",
+    "startMs": 28000,
+    "endMs": 31430,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Bil-wadh‘i, yaitu mengikuti ketentuan bahasa Arab.",
+    "startMs": 31430,
+    "endMs": 35680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Contoh:",
+    "startMs": 35680,
+    "endMs": 36980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "جَاءَ زَيْدٌ",
+    "startMs": 36980,
+    "endMs": 39150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Zaid telah datang.",
+    "startMs": 39150,
+    "endMs": 41350,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Kenapa disebut kalam?",
+    "startMs": 41350,
+    "endMs": 43000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Karena diucapkan,",
+    "startMs": 43000,
+    "endMs": 44620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "tersusun dari dua kata,",
+    "startMs": 44620,
+    "endMs": 46640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "maknanya sempurna,",
+    "startMs": 46640,
+    "endMs": 48340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dan menggunakan bahasa Arab.",
+    "startMs": 48340,
+    "endMs": 50400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Semua syaratnya terpenuhi.",
+    "startMs": 50400,
+    "endMs": 52970,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Bagaimana dengan...",
+    "startMs": 52970,
+    "endMs": 54720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "إِنْ جَاءَ زَيْدٌ",
+    "startMs": 54720,
+    "endMs": 57300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Jika Zaid datang...",
+    "startMs": 57300,
+    "endMs": 59460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Lalu, apa yang terjadi?",
+    "startMs": 59460,
+    "endMs": 61520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Nah, maknanya masih menggantung.",
+    "startMs": 61520,
+    "endMs": 63450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Artinya, belum mufid.",
+    "startMs": 63450,
+    "endMs": 66000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Sedangkan...",
+    "startMs": 66000,
+    "endMs": 67370,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "قُمْ",
+    "startMs": 67370,
+    "endMs": 68900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Berdirilah!",
+    "startMs": 68900,
+    "endMs": 70750,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Meskipun terlihat satu kata,",
+    "startMs": 70750,
+    "endMs": 72320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "di dalamnya terdapat dhamir tersembunyi,",
+    "startMs": 72320,
+    "endMs": 74640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "yaitu أَنْتَ, kamu.",
+    "startMs": 74640,
+    "endMs": 77420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Sehingga tetap memenuhi syarat murakkab.",
+    "startMs": 77420,
+    "endMs": 80150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Ingat empat syarat kalam!",
+    "startMs": 80150,
+    "endMs": 82880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Lafaz, murakkab,",
+    "startMs": 82880,
+    "endMs": 85480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "mufid, dan bil-wadh‘i.",
+    "startMs": 85480,
+    "endMs": 88720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Jika salah satunya tidak terpenuhi,",
+    "startMs": 88720,
+    "endMs": 90700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "belum disebut kalam.",
+    "startMs": 90700,
+    "endMs": 92700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Sekarang, coba perhatikan!",
+    "startMs": 92700,
+    "endMs": 95150,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "بَابُ الْمَسْجِدِ",
+    "startMs": 95150,
+    "endMs": 97800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Pintu masjid.",
+    "startMs": 97800,
+    "endMs": 99980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "الْبَابُ مَفْتُوحٌ",
+    "startMs": 99980,
+    "endMs": 102780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Pintu itu terbuka.",
+    "startMs": 102780,
+    "endMs": 105130,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Keduanya sama-sama terdiri dari dua kata.",
+    "startMs": 105130,
+    "endMs": 107550,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Tetapi, manakah yang termasuk kalam?",
+    "startMs": 107550,
+    "endMs": 110080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Mengapa?",
+    "startMs": 110080,
+    "endMs": 111630,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Tulis jawaban kalian di kolom komentar!",
+    "startMs": 111630,
+    "endMs": 113970,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Ikuti akun ini",
+    "startMs": 113970,
+    "endMs": 115360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "dan mari belajar nahwu dari nol",
+    "startMs": 115360,
+    "endMs": 117240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "hingga mampu membaca kitab kuning!",
+    "startMs": 117240,
+    "endMs": 118960,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
