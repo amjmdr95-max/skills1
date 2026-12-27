@@ -88,7 +88,7 @@ export const ThreeTypesScene: React.FC = () => {
                 fontSize: 72,
                 fontWeight: 700,
                 color,
-                lineHeight: 1.35,
+                lineHeight: 1.5,
               }}
             >
               {ex.ar}
@@ -150,7 +150,7 @@ export const ThreeTypesScene: React.FC = () => {
                   fontSize: 46,
                   fontWeight: 700,
                   color: tab.color,
-                  lineHeight: 1.3,
+                  lineHeight: 1.5,
                 }}
               >
                 {tab.ar}
@@ -207,7 +207,7 @@ export const ThreeTypesScene: React.FC = () => {
               fontSize: 80,
               fontWeight: 700,
               color: COLORS.gold,
-              lineHeight: 1.4,
+              lineHeight: 1.5,
             }}
           >
             أَقْسَامُ الكَلَامِ ثَلَاثَةٌ
@@ -261,7 +261,7 @@ export const ThreeTypesScene: React.FC = () => {
                 marginBottom: 8,
               }}
             >
-              01 • ISIM (اِسْمٌ)
+              01 • ISIM (<bdi dir="rtl" lang="ar" style={{ fontFamily: FONTS.arabic, fontWeight: 700, letterSpacing: "normal", lineHeight: 1.5 }}>اِسْمٌ</bdi>)
             </div>
             <div
               style={{
@@ -318,7 +318,7 @@ export const ThreeTypesScene: React.FC = () => {
                 marginBottom: 8,
               }}
             >
-              02 • FI'IL (فِعْلٌ)
+              02 • FI'IL (<bdi dir="rtl" lang="ar" style={{ fontFamily: FONTS.arabic, fontWeight: 700, letterSpacing: "normal", lineHeight: 1.5 }}>فِعْلٌ</bdi>)
             </div>
             <div
               style={{
@@ -375,7 +375,7 @@ export const ThreeTypesScene: React.FC = () => {
                 marginBottom: 8,
               }}
             >
-              03 • HARF (حَرْفٌ)
+              03 • HARF (<bdi dir="rtl" lang="ar" style={{ fontFamily: FONTS.arabic, fontWeight: 700, letterSpacing: "normal", lineHeight: 1.5 }}>حَرْفٌ</bdi>)
             </div>
             <div
               style={{
@@ -432,7 +432,7 @@ export const ThreeTypesScene: React.FC = () => {
                       fontSize: 78,
                       fontWeight: 700,
                       color: COLORS.harf,
-                      lineHeight: 1.35,
+                      lineHeight: 1.5,
                     }}
                   >
                     {h.ar}

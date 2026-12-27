@@ -12,6 +12,10 @@ Users may make edits in the code outside of the conversation.
 
 If you detect a surprising change made in the meanwhile, don't overwrite it, assume it was intentional or ask for confirmation.
 
+## Owner's default typography
+
+For all Indonesian/Arabic educational videos, use Poppins for Latin text and Scheherazade New for Arabic text (including mixed-script labels and captions). Follow the mandatory font loading, Arabic shaping, and layout checks in [Remotion Markup Best Practices](./remotion-markup/REFERENCE.md). Apply this default when creating, editing, or rendering a video; honor a later explicit font request instead.
+
 ## Creating a video
 
 If the user asks to make, create, or build a new video or composition, load [Create a new Remotion video](./remotion-create/REFERENCE.md), whether or not a Remotion project already exists.

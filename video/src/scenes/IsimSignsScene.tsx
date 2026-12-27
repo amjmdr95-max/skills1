@@ -160,7 +160,7 @@ export const IsimSignsScene: React.FC = () => {
               flexWrap: "wrap",
               justifyContent: "center",
               gap: 14,
-              lineHeight: 1.4,
+              lineHeight: 1.5,
             }}
           >
             {[
@@ -257,7 +257,7 @@ export const IsimSignsScene: React.FC = () => {
                 fontSize: 60,
                 fontWeight: 700,
                 color: COLORS.harf,
-                lineHeight: 1.3,
+                lineHeight: 1.5,
               }}
             >
               مِنْ
@@ -291,7 +291,7 @@ export const IsimSignsScene: React.FC = () => {
                 fontSize: 60,
                 fontWeight: 700,
                 color: COLORS.harf,
-                lineHeight: 1.3,
+                lineHeight: 1.5,
               }}
             >
               إِلَى

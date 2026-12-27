@@ -1,19 +1,20 @@
-import { loadFont as loadPlusJakartaSans } from "@remotion/google-fonts/PlusJakartaSans";
-import { loadFont as loadNotoNaskhArabic } from "@remotion/google-fonts/NotoNaskhArabic";
+import { loadFont as loadPoppins } from "@remotion/google-fonts/Poppins";
+import { loadFont as loadScheherazadeNew } from "@remotion/google-fonts/ScheherazadeNew";
 
-const latinFont = loadPlusJakartaSans("normal", {
+const latinFont = loadPoppins("normal", {
   weights: ["400", "500", "600", "700", "800"],
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
 });
 
-const arabicFont = loadNotoNaskhArabic("normal", {
+const arabicFont = loadScheherazadeNew("normal", {
   weights: ["400", "500", "600", "700"],
   subsets: ["arabic"],
 });
 
 export const FONTS = {
-  sans: latinFont.fontFamily,
-  arabic: arabicFont.fontFamily,
+  // Keep Arabic as the explicit fallback for mixed Indonesian/Arabic text.
+  sans: `"${latinFont.fontFamily}", "${arabicFont.fontFamily}", sans-serif`,
+  arabic: `"${arabicFont.fontFamily}", serif`,
 };
 
 export const COLORS = {

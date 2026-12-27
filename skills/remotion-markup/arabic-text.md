@@ -81,6 +81,8 @@ Render the units in a container with `dir="rtl"`, one `inline-block` span per un
 
 ## Fonts
 
+For this repository's Indonesian/Arabic educational videos, use Scheherazade New explicitly for Arabic and Poppins for Latin. Load Scheherazade New with the `arabic` subset and supported 400–700 weights; preserve harakat, use `lang="ar"`/`dir="rtl"`, and prefer whole words or lines. For embedded Arabic within Latin text, use an RTL `bdi` with the Arabic font and normal letter spacing. Allow about 1.5–1.7 line-height and check for clipped glyphs in rendered frames.
+
 Load an Arabic font explicitly, for example `@remotion/google-fonts/NotoSansArabic`, `IBMPlexSansArabic`, `Cairo` or `Tajawal`. See [google-fonts.md](google-fonts.md). A Latin-only font falls back to whatever Arabic font the render machine has.
 
 Avoid `letterSpacing` and `textTransform` on Arabic text.
