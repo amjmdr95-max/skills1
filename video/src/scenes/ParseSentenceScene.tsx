@@ -154,7 +154,7 @@ export const ParseSentenceScene: React.FC = () => {
                     : "2px solid transparent",
                   borderRadius: 20,
                   padding: "6px 20px",
-                  lineHeight: 1.35,
+                  lineHeight: 1.5,
                   transform: `scale(${isCurrent ? 1.07 : 1})`,
                   boxShadow: isCurrent ? `0 0 24px ${w.color}40` : "none",
                 }}
@@ -232,7 +232,11 @@ export const ParseSentenceScene: React.FC = () => {
                     {w.latin}
                   </span>
                   <span style={{ fontSize: 23, color: COLORS.textMuted, fontWeight: 500 }}>
-                    {w.role}
+                    {w.role.split(/(إِلَى)/u).map((part, index) =>
+                      part === "إِلَى" ? (
+                        <bdi key={index} dir="rtl" lang="ar" style={{ fontFamily: FONTS.arabic, letterSpacing: "normal", lineHeight: 1.5 }}>{part}</bdi>
+                      ) : part
+                    )}
                   </span>
                 </div>
               </div>
@@ -245,7 +249,7 @@ export const ParseSentenceScene: React.FC = () => {
                   fontSize: 52,
                   fontWeight: 700,
                   color: w.color,
-                  lineHeight: 1.3,
+                  lineHeight: 1.5,
                 }}
               >
                 {w.ar}

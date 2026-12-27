@@ -160,7 +160,7 @@ export const HookScene: React.FC = () => {
                       fontSize: 82,
                       fontWeight: 700,
                       color: isActive ? item.color : COLORS.text,
-                      lineHeight: 1.4,
+                      lineHeight: 1.5,
                     }}
                   >
                     {item.word}
@@ -200,7 +200,7 @@ export const HookScene: React.FC = () => {
                 fontSize: 120,
                 fontWeight: 700,
                 color: COLORS.gold,
-                lineHeight: 1.3,
+                lineHeight: 1.5,
                 textShadow: "0 12px 40px rgba(229, 185, 92, 0.3)",
               }}
             >
@@ -301,7 +301,7 @@ export const HookScene: React.FC = () => {
                         fontSize: 50,
                         fontWeight: 700,
                         color: chip.color,
-                        lineHeight: 1.3,
+                        lineHeight: 1.5,
                       }}
                     >
                       {chip.ar}

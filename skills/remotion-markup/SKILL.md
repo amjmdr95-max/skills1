@@ -256,6 +256,40 @@ For static maps, animated routes and markers, geographic explainers, Mapbox, Map
 
 When dealing with captions or subtitles, load the Remotion Captions (`remotion-captions` skill) skill for more information.
 
+## Project typography — Indonesian and Arabic educational videos
+
+Use the repository owner's font defaults unless the user explicitly requests a different font:
+
+- **Latin/Indonesian:** Poppins for titles, labels, body text, captions, and subtitles. Use weights 400–500 for body/captions and 600–800 for headings.
+- **Arabic:** Scheherazade New for all Arabic script, including fully vowelled grammar examples, quotations, Qur'anic excerpts, and Arabic words inside Indonesian sentences. Use supported weights 400–700 (not synthetic 800/900).
+- Preserve the original text, harakat, color coding, animation timing, audio and layout when changing fonts. Use `dir="rtl"`, `lang="ar"`, normal letter spacing and no text transformation for Arabic; isolate embedded Arabic with `<bdi dir="rtl" lang="ar">`. Animate words or lines rather than separating Arabic letters.
+- Allow about 1.5–1.7 line-height for Arabic and adequate padding for harakat. Review representative frames, especially dense captions and multi-line examples, and adjust spacing/size only as needed to prevent clipping or overlaps.
+- Load the fonts once in a shared theme module before rendering; use the returned font families rather than relying on the render machine's installed fonts. For offline rendering, use approved locally bundled font files with the appropriate licenses.
+- Run the project's typecheck and when rendering is requested, verify the completed MP4; do not report that a render passed if it has not finished.
+
+Use this shared theme pattern with the project's matching Remotion Google Fonts package version:
+
+```tsx
+import { loadFont as loadPoppins } from "@remotion/google-fonts/Poppins";
+import { loadFont as loadScheherazadeNew } from "@remotion/google-fonts/ScheherazadeNew";
+
+const latin = loadPoppins("normal", {
+  weights: ["400", "500", "600", "700", "800"],
+  subsets: ["latin", "latin-ext"],
+});
+const arabic = loadScheherazadeNew("normal", {
+  weights: ["400", "500", "600", "700"],
+  subsets: ["arabic"],
+});
+
+export const FONTS = {
+  sans: `"${latin.fontFamily}", "${arabic.fontFamily}", sans-serif`,
+  arabic: `"${arabic.fontFamily}", serif`,
+};
+```
+
+When writing mixed script, use Poppins on the parent and explicitly set `FONTS.arabic` on each Arabic run; do not apply Latin letter spacing to it.
+
 ## Arabic and right-to-left text
 
 For Arabic, Persian, Urdu or Hebrew text, read [arabic-text.md](arabic-text.md): set the base direction, animate by word, and split letters only in a way that keeps them joined.

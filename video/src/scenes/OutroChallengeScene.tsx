@@ -200,7 +200,7 @@ export const OutroChallengeScene: React.FC = () => {
                   fontSize: 66,
                   fontWeight: 700,
                   color: COLORS.text,
-                  lineHeight: 1.35,
+                  lineHeight: 1.5,
                 }}
               >
                 أَطِعْ
@@ -211,7 +211,7 @@ export const OutroChallengeScene: React.FC = () => {
                   fontSize: 66,
                   fontWeight: 700,
                   color: COLORS.text,
-                  lineHeight: 1.35,
+                  lineHeight: 1.5,
                 }}
               >
                 وَالِدَيْكَ
@@ -226,7 +226,7 @@ export const OutroChallengeScene: React.FC = () => {
                   border: `2.5px solid ${COLORS.goldBright}`,
                   borderRadius: 18,
                   padding: "2px 22px",
-                  lineHeight: 1.35,
+                  lineHeight: 1.5,
                 }}
               >
                 حَتَّى
@@ -237,7 +237,7 @@ export const OutroChallengeScene: React.FC = () => {
                   fontSize: 66,
                   fontWeight: 700,
                   color: COLORS.text,
-                  lineHeight: 1.35,
+                  lineHeight: 1.5,
                 }}
               >
                 تَفُوزَ
@@ -264,7 +264,7 @@ export const OutroChallengeScene: React.FC = () => {
                 lineHeight: 1.3,
               }}
             >
-              Kata <span style={{ color: COLORS.goldBright }}>hatta (حَتَّى)</span> masuk
+              Kata <span style={{ color: COLORS.goldBright }}>hatta (<bdi dir="rtl" lang="ar" style={{ fontFamily: FONTS.arabic, fontWeight: 700, letterSpacing: "normal", lineHeight: 1.5 }}>حَتَّى</bdi>)</span> masuk
               kategori apa?
             </div>
 

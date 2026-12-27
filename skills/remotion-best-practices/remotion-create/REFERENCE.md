@@ -39,6 +39,8 @@ As soon as the project can run, open [Remotion Studio](../remotion-studio/REFERE
 
 ## Designing a video
 
+For Indonesian/Arabic educational videos use Poppins for Latin titles, body and subtitles, and Scheherazade New for Arabic script, unless the user requests otherwise. Load both through a single shared theme module and follow the project typography instructions in Remotion Markup Best Practices. Check Arabic harakat, RTL and text wrapping before rendering.
+
 Keep the scaffold and add React Markup.
 Follow [Remotion React Markup Best Practices](../remotion-markup/REFERENCE.md) and [Video Layout Rules](video-layout.md) for video-first layout and text sizing guidance.
 

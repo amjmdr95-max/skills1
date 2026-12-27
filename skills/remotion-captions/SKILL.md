@@ -29,6 +29,8 @@ To transcribe video and audio files to generate captions, load the [transcribe-c
 
 ## Displaying captions
 
+For Indonesian/Arabic educational videos, use Poppins for Latin captions and Scheherazade New for Arabic words, including within mixed-script captions. Explicitly load both fonts and use RTL, isolated Arabic runs, normal letter spacing, and enough line spacing for harakat. Do not alter caption text or timestamps merely to change its font; reflow only when needed for readability.
+
 To display captions in your video, load the [display-captions.md](display-captions.md) file for more instructions.
 
 ## Importing captions
