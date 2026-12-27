@@ -1,0 +1,26 @@
+{
+  "name": "nahwu-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated educational video: Ilmu Nahwu — Kalam & Tiga Jenis Kata (Isim, Fi'il, Harf)",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts NahwuVideo out/nahwu-video.mp4",
+    "build:fast": "remotion render src/index.ts NahwuVideo out/nahwu-video.mp4 --codec=h264 --crf=22",
+    "still": "remotion still src/index.ts NahwuVideo out/preview.png --frame=90",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/google-fonts": "^4.0.280",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.2"
+  }
+}
